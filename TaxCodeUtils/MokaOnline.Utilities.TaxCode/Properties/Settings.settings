@@ -1,0 +1,9 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="MokaOnline.Utilities.TaxCode.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="MokaOnline_Utilities_TaxCode_WSPublicEHoaDon_WSPublicEHoaDon" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">https://wsdemo.ehoadon.vn/WSPublicEHoaDon.asmx</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

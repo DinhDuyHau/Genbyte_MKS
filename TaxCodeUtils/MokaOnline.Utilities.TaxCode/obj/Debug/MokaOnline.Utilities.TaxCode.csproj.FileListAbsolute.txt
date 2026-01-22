@@ -1,0 +1,34 @@
+D:\Temp\MokaOnline.Utilities.TaxCode\bin\Debug\MokaOnline.Utilities.TaxCode.dll
+D:\Temp\MokaOnline.Utilities.TaxCode\bin\Debug\MokaOnline.Utilities.TaxCode.pdb
+D:\Temp\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.csprojAssemblyReference.cache
+D:\Temp\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.csproj.CoreCompileInputs.cache
+D:\Temp\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.dll
+D:\Temp\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.pdb
+D:\MOKA\Online\2019\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.csproj.CoreCompileInputs.cache
+D:\MOKA\Online\2019\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.dll
+D:\MOKA\Online\2019\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.pdb
+D:\MOKA\Online\2019\MokaOnline.Utilities.TaxCode\bin\Debug\MokaOnline.Utilities.TaxCode.dll.config
+D:\MOKA\Online\2019\MokaOnline.Utilities.TaxCode\bin\Debug\MokaOnline.Utilities.TaxCode.dll
+D:\MOKA\Online\2019\MokaOnline.Utilities.TaxCode\bin\Debug\MokaOnline.Utilities.TaxCode.pdb
+D:\MOKA\Online\2019\MokaOnline.Utilities.TaxCode\bin\Debug\Newtonsoft.Json.dll
+D:\MOKA\Online\2019\MokaOnline.Utilities.TaxCode\bin\Debug\RemoteCommand.dll
+D:\MOKA\Online\2019\MokaOnline.Utilities.TaxCode\bin\Debug\Newtonsoft.Json.xml
+D:\MOKA\Online\2019\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.csproj.CopyComplete
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\MokaOnline.Utilities.TaxCode\bin\Debug\MokaOnline.Utilities.TaxCode.dll.config
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\MokaOnline.Utilities.TaxCode\bin\Debug\MokaOnline.Utilities.TaxCode.dll
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\MokaOnline.Utilities.TaxCode\bin\Debug\MokaOnline.Utilities.TaxCode.pdb
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\MokaOnline.Utilities.TaxCode\bin\Debug\Newtonsoft.Json.dll
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.csproj.AssemblyReference.cache
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.csproj.CoreCompileInputs.cache
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnli.A25A36D4.Up2Date
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.dll
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.pdb
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\MokaOnline.Utilities.TaxCode\bin\Debug\MokaOnline.Utilities.TaxCode.dll.config
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\MokaOnline.Utilities.TaxCode\bin\Debug\MokaOnline.Utilities.TaxCode.dll
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\MokaOnline.Utilities.TaxCode\bin\Debug\MokaOnline.Utilities.TaxCode.pdb
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\MokaOnline.Utilities.TaxCode\bin\Debug\Newtonsoft.Json.dll
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.csproj.AssemblyReference.cache
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.csproj.CoreCompileInputs.cache
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnli.A25A36D4.Up2Date
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.dll
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\MokaOnline.Utilities.TaxCode\obj\Debug\MokaOnline.Utilities.TaxCode.pdb

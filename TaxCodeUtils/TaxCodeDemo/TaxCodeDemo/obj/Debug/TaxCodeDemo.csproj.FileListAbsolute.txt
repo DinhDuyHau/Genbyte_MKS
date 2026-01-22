@@ -1,0 +1,42 @@
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\bin\TaxCodeDemo.dll.config
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\bin\TaxCodeDemo.dll
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\bin\TaxCodeDemo.pdb
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\obj\Debug\TaxCodeDemo.csprojAssemblyReference.cache
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\obj\Debug\TaxCodeDemo.csproj.CoreCompileInputs.cache
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\obj\Debug\TaxCodeDemo.dll
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\obj\Debug\TaxCodeDemo.pdb
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\bin\MokaOnline.Utilities.TaxCode.dll
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\bin\RemoteCommand.dll
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\bin\Newtonsoft.Json.dll
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\bin\MokaOnline.Utilities.TaxCode.pdb
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\bin\MokaOnline.Utilities.TaxCode.dll.config
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\bin\Newtonsoft.Json.xml
+D:\MOKA\Online\2019\DEMO\TaxCodeDemo\obj\Debug\TaxCodeDemo.csproj.CopyComplete
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\bin\TaxCodeDemo.dll.config
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\bin\TaxCodeDemo.dll
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\bin\TaxCodeDemo.pdb
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\bin\MokaOnline.Utilities.TaxCode.dll
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\bin\RemoteCommand.dll
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\bin\Newtonsoft.Json.dll
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\bin\MokaOnline.Utilities.TaxCode.pdb
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\bin\MokaOnline.Utilities.TaxCode.dll.config
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\bin\Newtonsoft.Json.xml
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\obj\Debug\TaxCodeDemo.csproj.AssemblyReference.cache
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\obj\Debug\TaxCodeDemo.csproj.CoreCompileInputs.cache
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\obj\Debug\TaxCodeD.3383A869.Up2Date
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\obj\Debug\TaxCodeDemo.dll
+D:\MOKA\Online\2019\LIB\[2019] ALL SOURCE\TaxCodeDemo\TaxCodeDemo\obj\Debug\TaxCodeDemo.pdb
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\bin\TaxCodeDemo.dll.config
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\bin\TaxCodeDemo.dll
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\bin\TaxCodeDemo.pdb
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\bin\MokaOnline.Utilities.TaxCode.dll
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\bin\RemoteCommand.dll
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\bin\Newtonsoft.Json.dll
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\bin\MokaOnline.Utilities.TaxCode.pdb
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\bin\MokaOnline.Utilities.TaxCode.dll.config
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\bin\Newtonsoft.Json.xml
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\obj\Debug\TaxCodeDemo.csproj.AssemblyReference.cache
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\obj\Debug\TaxCodeDemo.csproj.CoreCompileInputs.cache
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\obj\Debug\TaxCodeD.3383A869.Up2Date
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\obj\Debug\TaxCodeDemo.dll
+D:\HHM-SHOP\TaxCodeUtils\TaxCodeUtils\TaxCodeDemo\TaxCodeDemo\obj\Debug\TaxCodeDemo.pdb

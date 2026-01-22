@@ -1,0 +1,6 @@
+D:\Temp\MokaOnline.Utilities.TaxCode\bin\Release\MokaOnline.Utilities.TaxCode.dll
+D:\Temp\MokaOnline.Utilities.TaxCode\bin\Release\MokaOnline.Utilities.TaxCode.pdb
+D:\Temp\MokaOnline.Utilities.TaxCode\obj\Release\MokaOnline.Utilities.TaxCode.csprojAssemblyReference.cache
+D:\Temp\MokaOnline.Utilities.TaxCode\obj\Release\MokaOnline.Utilities.TaxCode.csproj.CoreCompileInputs.cache
+D:\Temp\MokaOnline.Utilities.TaxCode\obj\Release\MokaOnline.Utilities.TaxCode.dll
+D:\Temp\MokaOnline.Utilities.TaxCode\obj\Release\MokaOnline.Utilities.TaxCode.pdb
